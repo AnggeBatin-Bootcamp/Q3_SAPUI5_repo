@@ -1,6 +1,34 @@
-<mvc:View controllerName="githubbootcampui5.controller.MainView"
-    xmlns:mvc="sap.ui.core.mvc"
-    xmlns="sap.m">
-    <Page id="page" title="{i18n>title}">
+<mvc:View xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m" controllerName="githubbootcampui5.controller.MainView">
+    <Page id="page" title="{i18n>title}" busyIndicatorSize="Small">
+    <content>
+        <sap.ui.layout.form:SimpleForm xmlns:sap.ui.layout.form="sap.ui.layout.form" xmlns:sap.ui.core="sap.ui.core" editable="true" layout="ResponsiveGridLayout" id="form0">
+            <sap.ui.layout.form:content>
+                <Label text="Name" id="label0"/>
+                <Input width="70%" id="input0"/>
+                 <Label text="Street/No" id="label1"/>
+                 <Input width="100%" id="input1"/>
+                 <Input width="39%" id="input2"/>
+                <Label xmlns="sap.m" text="Name" id="label0_copy"/>
+                <Label xmlns="sap.m" text="ZIP Code/City" id="label1_copy"/>
+                 <HBox width="100%" fitContainer="true" class="sapUiNoMargin sapUiNoContentPadding">
+                <Input xmlns="sap.m" width="95%" id="input1_copy" class="sapUiTinyMarginEnd sapUiNoMargin"/>
+                <Input xmlns="sap.m" width="315%" id="input2_copy" class="sapUiNoMargin"/>
+                </HBox>
+                <Label text="Country"/>
+                    <Select xmlns:core="sap.ui.core" id="countrySelect" width="70%">
+                        <items>
+                            <core:Item key="England" text="England"/>
+                            <core:Item key="Germany" text="Germany"/>
+                            <core:Item key="USA" text="USA"/>
+                            <core:Item key="Philippines" text="Philippines"/>
+                         </items>   
+                    </Select>    
+                <HBox width="100%"  justifyContent="End" class="sapUiSmallMarginTop">
+                    <Button text="Save" id="button0" type="Emphasized"/>
+                    <Button text="Clear" id="button1" press="onClear"/>
+                </HBox>    
+                </sap.ui.layout.form:content>          
+        </sap.ui.layout.form:SimpleForm>
+    </content>
     </Page>
 </mvc:View>
